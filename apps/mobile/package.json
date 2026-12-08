@@ -42,7 +42,7 @@
 		"@capacitor-community/keep-awake": "^8.0.1",
 		"@capacitor/android": "^8.6.3",
 		"@capacitor/core": "^8.6.3",
-		"@capacitor/local-notifications": "^8.3.1",
+		"@capacitor/local-notifications": "^9.0.0",
 		"@granite/shared": "workspace:*",
 		"idb": "^8.0.3"
 	}
