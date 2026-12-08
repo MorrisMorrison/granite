@@ -61,8 +61,8 @@ importers:
         specifier: ^8.0.1
         version: 8.0.1(@capacitor/core@8.6.3)
       '@capacitor/android':
-        specifier: ^8.6.3
-        version: 8.6.3(@capacitor/core@8.6.3)
+        specifier: ^9.1.0
+        version: 9.1.0(@capacitor/core@8.6.3)
       '@capacitor/core':
         specifier: ^8.6.3
         version: 8.6.3
@@ -437,10 +437,10 @@ packages:
     peerDependencies:
       '@capacitor/core': '>=8.0.0'
 
-  '@capacitor/android@8.6.3':
-    resolution: {integrity: sha512-hTRLGYBUr7UoFSvn+1dnTwgPV7q0FgcTAVA6Y2i0wYzEkq3vR3oSaIs6ERO8WiqeIAupbbL74iG3OwM7BA1bcQ==}
+  '@capacitor/android@9.1.0':
+    resolution: {integrity: sha512-aP5oOStCT8VkeZBvKRnQ9Ovv7hRX/1HhV1Any3B/0msJ2e2IEVP2O60wLy5jExCKKHIrovh3HnNhZpOgKFbNrQ==}
     peerDependencies:
-      '@capacitor/core': ^8.6.0
+      '@capacitor/core': ^9.1.0
 
   '@capacitor/cli@8.6.3':
     resolution: {integrity: sha512-HBZ5mb9CNv5TzEW+vjB3aWKi7JIZRb7ExxsVaH/OLd19qXlarWxc2vUXAKtM6Zl2LmTb/rX8hN1q1BvwO7gb7w==}
@@ -3285,6 +3285,10 @@ packages:
     resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
     engines: {node: '>=22.19.0'}
 
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
+    engines: {node: '>=22.19.0'}
+
   unified@11.0.5:
     resolution: {integrity: sha512-xKvGhPWw3k84Qjh8bI3ZeJjqnyadK+GEFtazSfZv/rKeTkTjOJho6mFqh2SM96iIcZokxiOpg78GazTSg8+KHA==}
 
@@ -3905,7 +3909,7 @@ snapshots:
     dependencies:
       '@capacitor/core': 8.6.3
 
-  '@capacitor/android@8.6.3(@capacitor/core@8.6.3)':
+  '@capacitor/android@9.1.0(@capacitor/core@8.6.3)':
     dependencies:
       '@capacitor/core': 8.6.3
 
@@ -5966,7 +5970,7 @@ snapshots:
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
       tough-cookie: 6.1.0
-      undici: 8.14.0
+      undici: 8.14.1
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
@@ -7091,6 +7095,8 @@ snapshots:
   undici@6.29.1: {}
 
   undici@8.14.0: {}
+
+  undici@8.14.1: {}
 
   unified@11.0.5:
     dependencies:
