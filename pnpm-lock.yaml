@@ -59,16 +59,16 @@ importers:
     dependencies:
       '@capacitor-community/keep-awake':
         specifier: ^8.0.1
-        version: 8.0.1(@capacitor/core@8.6.3)
+        version: 8.0.1(@capacitor/core@9.1.0)
       '@capacitor/android':
         specifier: ^8.6.3
-        version: 8.6.3(@capacitor/core@8.6.3)
+        version: 8.6.3(@capacitor/core@9.1.0)
       '@capacitor/core':
-        specifier: ^8.6.3
-        version: 8.6.3
+        specifier: ^9.1.0
+        version: 9.1.0
       '@capacitor/local-notifications':
         specifier: ^8.3.1
-        version: 8.3.1(@capacitor/core@8.6.3)
+        version: 8.3.1(@capacitor/core@9.1.0)
       '@granite/shared':
         specifier: workspace:*
         version: link:../../packages/shared
@@ -447,8 +447,8 @@ packages:
     engines: {node: '>=22.0.0'}
     hasBin: true
 
-  '@capacitor/core@8.6.3':
-    resolution: {integrity: sha512-WJ/DM2OTriEED5sI4jUyJU0NL3QJ/YenS2+SepW/nghMA5ixFJhm8NqGWdqDYYg+eRtJkjD8PcXtIxy4zTP0PA==}
+  '@capacitor/core@9.1.0':
+    resolution: {integrity: sha512-vX7+XBqmgvg3y2ouMonbKV22lix8+L0kVMKzKL/Hb/UZ+iM9Nsku3UuTc/acin2G2StFMD9Q38qWkFhCfn67cw==}
 
   '@capacitor/local-notifications@8.3.1':
     resolution: {integrity: sha512-F7zu/+p/mIR958YP4axOkeI5hBKRaXDyYjbNPrAil2wWfd7OxScPSTvP9t85NpQ0eULVRu0/sntoxOg6ck477A==}
@@ -3285,6 +3285,10 @@ packages:
     resolution: {integrity: sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==}
     engines: {node: '>=22.19.0'}
 
+  undici@8.14.1:
+    resolution: {integrity: sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==}
+    engines: {node: '>=22.19.0'}
+
   unified@11.0.5:
     resolution: {integrity: sha512-xKvGhPWw3k84Qjh8bI3ZeJjqnyadK+GEFtazSfZv/rKeTkTjOJho6mFqh2SM96iIcZokxiOpg78GazTSg8+KHA==}
 
@@ -3901,13 +3905,13 @@ snapshots:
   '@bruits/satteri-win32-x64-msvc@0.11.7':
     optional: true
 
-  '@capacitor-community/keep-awake@8.0.1(@capacitor/core@8.6.3)':
+  '@capacitor-community/keep-awake@8.0.1(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 8.6.3
+      '@capacitor/core': 9.1.0
 
-  '@capacitor/android@8.6.3(@capacitor/core@8.6.3)':
+  '@capacitor/android@8.6.3(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 8.6.3
+      '@capacitor/core': 9.1.0
 
   '@capacitor/cli@8.6.3(supports-color@10.2.2)':
     dependencies:
@@ -3932,13 +3936,13 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@capacitor/core@8.6.3':
+  '@capacitor/core@9.1.0':
     dependencies:
       tslib: 2.9.1
 
-  '@capacitor/local-notifications@8.3.1(@capacitor/core@8.6.3)':
+  '@capacitor/local-notifications@8.3.1(@capacitor/core@9.1.0)':
     dependencies:
-      '@capacitor/core': 8.6.3
+      '@capacitor/core': 9.1.0
 
   '@capsizecss/unpack@4.0.1':
     dependencies:
@@ -5966,7 +5970,7 @@ snapshots:
       parse5-parser-stream: 8.1.1
       saxes: 6.0.0
       tough-cookie: 6.1.0
-      undici: 8.14.0
+      undici: 8.14.1
       w3c-xmlserializer: 6.0.0
       webidl-conversions: 8.0.1
       whatwg-mimetype: 5.0.0
@@ -7091,6 +7095,8 @@ snapshots:
   undici@6.29.1: {}
 
   undici@8.14.0: {}
+
+  undici@8.14.1: {}
 
   unified@11.0.5:
     dependencies:
