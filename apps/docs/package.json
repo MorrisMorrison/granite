@@ -12,11 +12,11 @@
 	},
 	"dependencies": {
 		"@astrojs/starlight": "^0.43.2",
-		"astro": "^7.4.14",
-		"starlight-openapi": "^0.27.1"
+		"astro": "^7.5.0",
+		"starlight-openapi": "^0.27.2"
 	},
 	"devDependencies": {
-		"astro-mermaid": "^2.2.1",
+		"astro-mermaid": "^2.2.2",
 		"mermaid": "^12.4.1"
 	}
 }
