@@ -21,7 +21,7 @@
 		"cap:sync": "vite build && cap sync android"
 	},
 	"devDependencies": {
-		"@capacitor/cli": "^8.6.3",
+		"@capacitor/cli": "^9.2.0",
 		"@codecov/vite-plugin": "^2.0.1",
 		"@playwright/test": "^1.66.0",
 		"@sveltejs/adapter-static": "^4.0.1",
