@@ -47,7 +47,10 @@ no-ops, so there is no separate UI codebase for web versus mobile.
 Deferred/native-heavy: Apple Health / Google Fit, Apple Watch / Wear OS — the one area where Capacitor is
 weaker than React Native (see ADR-0002).
 
-The app needs **Android System WebView 103 or newer** (`minWebViewVersion`).
+The app is built on **Capacitor 9** and needs **Android 8.0 (API 26) or newer** and **Android System
+WebView 103 or newer** (`minWebViewVersion`). It targets API 36: targeting API 37 (Android 17) blocks
+local-network traffic without the `ACCESS_LOCAL_NETWORK` runtime permission, which would break
+connecting to a server on your LAN. The target goes up together with a request for that permission.
 
 ## Screens
 
@@ -87,5 +90,5 @@ already knows its own origin, so this applies to the native app only.
 - **CI:** [`android.yml`](../../.github/workflows/android.yml) builds a **debug APK** on PRs touching the app
   and uploads it as the `granite-debug-apk` artifact (14-day retention) — installable for testing.
 - **Next:** signed release APKs on GitHub Releases, one per `v*` tag. iOS later (needs macOS CI).
-- **Build locally** (JDK 21 + Android SDK): `pnpm --filter mobile run cap:sync`, then open
+- **Build locally** (JDK 21 + Android SDK with platform 37; Gradle 9, AGP 9): `pnpm --filter mobile run cap:sync`, then open
   `apps/mobile/android` in Android Studio, or run `./gradlew assembleDebug` there.
