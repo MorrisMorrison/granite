@@ -1,6 +1,7 @@
 # Dependabot version updates. Security updates are configured separately in the
 # repo settings. Minor/patch bumps are grouped into one PR per ecosystem to keep
-# the noise down; majors still come as individual PRs so they get a proper look.
+# the noise down; majors still come as individual PRs so they get a proper look
+# (except Capacitor, whose packages share one major and come as one PR).
 version: 2
 updates:
   # Go API (apps/api/go.mod)
@@ -26,6 +27,14 @@ updates:
     commit-message:
       prefix: "chore(deps)"
     groups:
+      # Capacitor majors move together: the CLI, core, the Android platform and
+      # the plugins have to be on the same major, and each major needs changes to
+      # the native project (apps/mobile/android). Dependabot puts a dependency in
+      # the first group it matches, so this group must stay above "npm"; its
+      # minor/patch bumps fall through to the "npm" group below.
+      capacitor:
+        patterns: ["@capacitor/*", "@capacitor-community/*"]
+        update-types: ["major"]
       npm:
         update-types: ["minor", "patch"]
     ignore:
