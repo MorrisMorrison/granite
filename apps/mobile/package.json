@@ -21,28 +21,28 @@
 		"cap:sync": "vite build && cap sync android"
 	},
 	"devDependencies": {
-		"@capacitor/cli": "^9.2.0",
+		"@capacitor/cli": "^9.2.1",
 		"@codecov/vite-plugin": "^2.0.1",
 		"@playwright/test": "^1.66.1",
-		"@sveltejs/adapter-static": "^4.0.1",
-		"@sveltejs/kit": "^3.5.3",
-		"@sveltejs/vite-plugin-svelte": "^7.3.3",
+		"@sveltejs/adapter-static": "^4.0.2",
+		"@sveltejs/kit": "^3.7.0",
+		"@sveltejs/vite-plugin-svelte": "^7.4.0",
 		"@testing-library/dom": "^10.4.1",
 		"@testing-library/svelte": "^5.4.2",
 		"@vitest/coverage-v8": "^5.1.2",
 		"fake-indexeddb": "^6.2.9",
 		"jsdom": "^31.3.0",
-		"svelte": "^5.61.1",
-		"svelte-check": "^4.8.1",
+		"svelte": "^5.63.0",
+		"svelte-check": "^4.8.2",
 		"typescript": "^6.0.3",
-		"vite": "^8.4.4",
+		"vite": "^8.4.6",
 		"vitest": "^5.1.2"
 	},
 	"dependencies": {
 		"@capacitor-community/keep-awake": "^9.0.0",
-		"@capacitor/android": "^9.2.0",
-		"@capacitor/core": "^9.2.0",
-		"@capacitor/local-notifications": "^9.0.0",
+		"@capacitor/android": "^9.2.1",
+		"@capacitor/core": "^9.2.1",
+		"@capacitor/local-notifications": "^9.0.1",
 		"@granite/shared": "workspace:*",
 		"idb": "^8.0.3"
 	}
